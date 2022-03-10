@@ -1,27 +1,27 @@
-Welcome to the savingchina.github.io wiki!
+No emotion should be involved, treat it is a job record the art of communication. 
+The project meant to record modern censorship and it is impact on society
+Please do not alter the comments, 
+打开 https://news.sina.com.cn/world/
 
-https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%BB%BA%E7%AB%8B%E7%9A%84%E5%AE%9E%E9%AA%8C%E5%AE%A4%E6%9B%BE%E5%81%9A%E8%9D%99%E8%9D%A0%E5%86%A0%E7%8A%B6%E7%97%85%E6%AF%92%E8%AF%95%E9%AA%8C%23&topic_ad=
+Pick the key disinformation   
 
-#美建立的实验室曾做蝙蝠冠状病毒试验#
-今日阅读1.4亿 今日讨论3.5万
+![image](https://user-images.githubusercontent.com/101342733/157689542-f072b410-22f9-48d4-91a4-70264765a85f.png)
 
-越来越好看的彼得潘 
-：所以新冠就是他们整出来的呗[怒]
-49901
-今天15:47
+Must record 
+1. * the original url, 
+1. * title text 
+1. * top 3 comments text and counts  
+ 
+![image](https://user-images.githubusercontent.com/101342733/157689610-8de0e165-bc21-4c88-9184-badc59712df4.png)
 
+发现墙内网管操控不仅操控舆论，事后还会删评论，比如所有拜登 “狼来了”。
+http://k.sina.com.cn/article_2019914355_78657273020013v4m.html
+拜登被乌克兰政府辟谣！一再炒作“狼来了”，泽连斯基：根本没事
+很多评论都删了。 
 
-曹贼你休走 ：我勒个去，算不算实锤
-30363
-今天15:47
+记录墙内网管操控新闻， 审查评论。
+请挑排名高，洗脑洗的有创意的，评论多的。 
 
-
-东亚泰迪南抄县又称西八国 ：查查所谓的“电子烟肺炎”
-18840
-今天15:48
-
-波猪i 
-：所以传言新冠病毒就是他们整出来的是真的[哆啦A梦吃惊]
-投诉
-13417
-
+高血压免进，请把它当工作，对后代负责，
+跟帖不应该涉及任何情绪，记录文字不删不改。
+这些材料收集起来只是用于防止将来更大的悲剧发生。 
