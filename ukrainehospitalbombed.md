@@ -1,5 +1,11 @@
+1.4 M fans. 
+
+![image](https://user-images.githubusercontent.com/101342733/157700743-55558f28-ca22-44e2-9055-6c6ac1713b25.png)
+
 
 ![image](https://user-images.githubusercontent.com/101342733/157699808-f286988d-1199-4590-ba0b-fb43b42eae5c.png)
+
+
 somebodyinsomewhere ：拿平民当肉盾呗，典型的纳粹
 54
 今天15:53
