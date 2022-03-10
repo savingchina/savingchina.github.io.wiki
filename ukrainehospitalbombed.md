@@ -1,4 +1,4 @@
-1.4 M fans. 
+A blog with 1.4 M fans twisted logic. 
 
 ![image](https://user-images.githubusercontent.com/101342733/157700743-55558f28-ca22-44e2-9055-6c6ac1713b25.png)
 
