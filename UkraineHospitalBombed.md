@@ -1,4 +1,5 @@
-Bloggers with 3 M fans twisted logic. 
+The news are suppressed intentionally 
+Thanks for two Bloggers with 3 M fans twisted logic. 
 
 台湾傻事
 粉丝142.3万
@@ -45,3 +46,6 @@ somebodyinsomewhere ：拿平民当肉盾呗，典型的纳粹
 共3条回复
 
 千城暮煕:所以说舆论阵地你不占领，别人就上了，这就是给我们的警示，以后要是梧桐，不知道得怎么的造谣
+
+
+俄军轰炸乌克兰妇产医院在热搜上一根毛都看不到，... 立马给你掐头去尾错位翻译安排到热搜第二名，这就是中国人骨子里的温良吗
