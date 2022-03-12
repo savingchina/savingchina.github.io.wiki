@@ -1,5 +1,6 @@
-The news are suppressed intentionally 
-Thanks for two Bloggers with 3 M fans twisted logic. 
+The news are suppressed intentionally. 
+ 
+Thanks for two Bloggers with 3 M fans twisted logic, it registered some views. 
 
 台湾傻事
 粉丝142.3万
